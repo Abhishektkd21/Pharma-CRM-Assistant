@@ -1,0 +1,10 @@
+{
+  "name": "Physician CRM - AI Interaction Logger",
+  "description": "An AI-first CRM module for Healthcare Professionals (HCP) featuring structured logging and a natural language AI assistant for field representatives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-Powered Form Filling",
+    "Conversational CRM Interface",
+    "Interaction Analytics"
+  ]
+}
